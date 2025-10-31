@@ -1,0 +1,151 @@
+header {
+    display: flex;
+    background-color: green;
+    padding-left: 80%;
+    padding-top: 3%;
+    gap: 2%;
+
+}
+
+i {
+    color: white;
+    font-size: 100px;
+
+}
+
+i:hover {
+    color: yellow;
+}
+
+section {
+    display: flex;
+    background-color: rgb(14, 119, 14);
+    height: 10%;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 40px;
+
+}
+
+nav {
+    display: flex;
+    padding-top: 2%;
+    padding-left: 15%;
+    gap: 2%;
+}
+
+#main {
+    display: flex;
+}
+
+a:hover {
+    color: yellow;
+}
+
+.box {
+    position: relative;
+    display: inline-block;
+
+    margin-right: 20px;
+    margin-left: 5px;
+}
+
+.box:hover::after {
+
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    right: -10px;
+    left: 70px;
+    /* adjust to position the arrow */
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 40px solid transparent;
+    border-right: 40px solid transparent;
+    border-top: 40px solid gold;
+}
+
+
+iframe {
+    width: 100%;
+
+}
+
+h1 {
+    padding-top: 4px;
+    text-align: center;
+    font-style: italic;
+}
+
+div {
+    display: flex;
+    padding-left: 10%;
+    gap: 20px;
+}
+
+figcaption {
+    text-align: center;
+    font-size: 50px;
+    font-style: bold;
+}
+
+#more {
+    background-color: green;
+    padding-left: none;
+}
+
+#video {
+    background-color: white;
+    padding-left: none;
+}
+
+#games {
+    background-color: rgb(55, 55, 183);
+    padding-left: none;
+}
+
+.legal {
+    background-color: white;
+    padding-top: 5%;
+    gap: 2%;
+}
+
+#footer {
+    background-color: white;
+
+}
+
+p {
+    font-size: 20px;
+    padding-top: 10%;
+    padding-left: 2%;
+}
+
+.dropdown {
+    position: relative;
+
+}
+
+.dropdown-content {
+    padding-bottom: 50%;
+    display: none;
+    position: absolute;
+    background-color: white;
+    width: 10000px;
+    height: 50px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    padding: 3%;
+    margin-top: 150px;
+    margin-right: 2%;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+    width: 3000px;
+    padding-left: -50%;
+    padding-right: 100%;
+}
